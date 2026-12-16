@@ -20,7 +20,7 @@ const HOME = '';
 const AREAS = [
   { id: 'overview', chip: 'Whole studio', cam: isSmall ? B(0.2, -7.0, 2.35) : B(0.3, -6.4, 2.1), target: B(-0.6, 0.6, 1.1) },
   { id: 'about', chip: 'About Jo Valencia', num: 'Designer by day, Ninja at night', title: 'About Jo Valencia',
-    text: 'Designer and digital fabricator with 15+ years across graphic design, product development, 3D printing, CNC and laser cutting. University Research Associate at LIKHA FabLab, Batangas State University, and guest lecturer at its College of Architecture, Fine Arts and Design.',
+    text: 'Designer and digital fabricator with 15+ years across graphic design, product development, 3D printing, CNC and laser cutting. I take ideas from first sketch to finished piece — by hand and by machine — and teach as a guest lecturer in architecture, fine arts and design.',
     anchor: B(-1.5, 3.7, 2.25), cam: B(-1.5, -0.6, 1.75), target: B(-1.5, 3.9, 1.7),
     links: [['Read my story', 'about.html', true], ["Let's talk", 'work.html#contact']] },
   { id: 'branding', chip: 'Branding', num: 'The Brand Desk', title: 'Branding & layout',
